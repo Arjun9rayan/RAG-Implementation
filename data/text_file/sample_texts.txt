@@ -1,0 +1,25 @@
+Artificial Intelligence (AI) is the field of computer science that focuses on creating systems capable of performing tasks that normally require human intelligence. These tasks include learning, reasoning, problem-solving, language understanding, and decision-making.
+
+Machine Learning is a subset of Artificial Intelligence. Instead of being explicitly programmed, machine learning models learn patterns from data and use those patterns to make predictions or decisions. Common machine learning algorithms include Linear Regression, Decision Trees, Random Forests, Support Vector Machines, and Neural Networks.
+
+Deep Learning is a specialized branch of Machine Learning that uses artificial neural networks with multiple hidden layers. Deep learning has achieved remarkable success in computer vision, natural language processing, speech recognition, and autonomous driving.
+
+Natural Language Processing (NLP) enables computers to understand, interpret, and generate human language. Modern NLP systems use transformer-based models such as BERT, GPT, and T5 to perform tasks like text summarization, translation, sentiment analysis, and question answering.
+
+Retrieval-Augmented Generation (RAG) combines information retrieval with large language models. Instead of relying solely on the knowledge stored within the model's parameters, a RAG system retrieves relevant documents from an external knowledge base and provides them as context before generating a response. This approach improves factual accuracy and allows the system to answer questions about private or domain-specific data.
+
+LangChain is an open-source framework that simplifies the development of applications powered by large language models. It provides tools for document loading, text splitting, embedding generation, vector databases, retrieval, prompt engineering, memory management, and agent creation.
+
+A document loader is responsible for reading data from various sources such as text files, PDFs, Word documents, web pages, or databases. After loading, the document is usually split into smaller chunks because language models have context length limitations.
+
+Text splitting is an important preprocessing step in a RAG pipeline. Instead of embedding an entire document as one vector, the document is divided into smaller overlapping chunks. This improves retrieval quality because only the most relevant chunks are retrieved during question answering.
+
+Embeddings are numerical vector representations of text. Similar pieces of text have embeddings that are close together in vector space. Embedding models convert words, sentences, or paragraphs into vectors that can be efficiently searched.
+
+A vector database stores embeddings and enables fast similarity search. Popular vector databases include Pinecone, Chroma, FAISS, Weaviate, and Milvus. During retrieval, the user's query is converted into an embedding, and the vector database returns the most similar document chunks.
+
+The typical RAG workflow consists of several steps. First, documents are loaded. Next, they are split into chunks. Then embeddings are generated for each chunk. These embeddings are stored in a vector database. When a user asks a question, the query is embedded, similar chunks are retrieved, and both the query and retrieved context are sent to a large language model to generate the final answer.
+
+Python is one of the most popular programming languages for Artificial Intelligence and Machine Learning because of its simplicity and rich ecosystem of libraries such as NumPy, Pandas, Scikit-learn, TensorFlow, PyTorch, and LangChain.
+
+Jupyter Notebook is widely used for data science and AI experimentation. It allows developers to write code, execute it interactively, visualize outputs, and document their work in a single notebook.
